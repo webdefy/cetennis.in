@@ -1,4 +1,4 @@
-# www.cetennis.in (client site: Competitive Edge Tennis Academy)
+# cetennis.in (client site: Competitive Edge Tennis Academy)
 
 Static HTML site for a client. Treat content as the client's: don't change facts, prices or contact details unless asked.
 
